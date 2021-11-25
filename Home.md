@@ -65,7 +65,7 @@ Here are the all uses and features of the tool. We are working hard and constant
 	  -v, --version         Print version of the Tool
 	```
 
-- Basic Scan which is the default one. `-d` flag is a required flag which is for specifing a domain without. eg: `target.com` without specifing any protocols.
+- Basic Scan which is the default one. `-d` flag is a required flag which is for specifying a domain. eg: `target.com` without specifying any protocols.
 	```shell-session
 	┌──(elliot@archlinux)-[~]-[192.168.225.72]-[]
 	└─$ webhawk -d 'gauravraj.tech'
@@ -158,4 +158,230 @@ Here are the all uses and features of the tool. We are working hard and constant
 	information, visit https://registrar-console.centralnic.com/pub/whois_guidance.
 	
 	---------------------------------[ End of the Information ]------------------------------------
+	```
+- DNS Lookup
+	```shell-session
+	┌──(elliot@archlinux)-[~]-[192.168.225.72]-[]
+	└─$ webhawk -l -d 'gauravraj.tech'
+	░█████   ███   █████          █████     █████   █████                           █████     
+	░░███   ░███  ░░███          ░░███     ░░███   ░░███                           ░░███      
+	 ░███   ░███   ░███   ██████  ░███████  ░███    ░███   ██████   █████ ███ █████ ░███ █████
+	 ░███   ░███   ░███  ███░░███ ░███░░███ ░███████████  ░░░░░███ ░░███ ░███░░███  ░███░░███ 
+	 ░░███  █████  ███  ░███████  ░███ ░███ ░███░░░░░███   ███████  ░███ ░███ ░███  ░██████░  
+	  ░░░█████░█████░   ░███░░░   ░███ ░███ ░███    ░███  ███░░███  ░░███████████   ░███░░███ 
+	    ░░███ ░░███     ░░██████  ████████  █████   █████░░████████  ░░████░████    ████ █████
+	     ░░░   ░░░       ░░░░░░  ░░░░░░░░  ░░░░░   ░░░░░  ░░░░░░░░    ░░░░ ░░░░    ░░░░ ░░░░░ 
+
+	                                    Created by Gaurav Raj
+	                                      [TheHackersBrain]
+
+	                            [+] Target Domain: gauravraj.tech
+
+	 [*] Scanning Started...
+	 [S] Scan Type: [DNS Lookup]
+
+	------------------------------------[ DNS Lookup ]------------------------------------
+	A : 185.199.110.153
+	A : 185.199.109.153
+	A : 185.199.108.153
+	A : 185.199.111.153
+	AAAA : 2606:50c0:8002::153
+	AAAA : 2606:50c0:8000::153
+	AAAA : 2606:50c0:8003::153
+	AAAA : 2606:50c0:8001::153
+	TXT : "google-site-verification=OhJkHhWQmLakPIJsasHR71K-zG0VfSq6Hgk3KP2bigY"
+	SOA : ns1.dns-parking.com. dns.hostinger.com. 2021112501 10000 2400 604800 3600
+	--------------------------------[ DNS Lookup Ends Here ]------------------------------------
+	```
+
+- Geo-IP Lookup
+	```shell-session
+	┌──(elliot@archlinux)-[~]-[192.168.225.72]-[]
+	└─$ webhawk -g -d 'gauravraj.tech'
+	░█████   ███   █████          █████     █████   █████                           █████     
+	░░███   ░███  ░░███          ░░███     ░░███   ░░███                           ░░███      
+	 ░███   ░███   ░███   ██████  ░███████  ░███    ░███   ██████   █████ ███ █████ ░███ █████
+	 ░███   ░███   ░███  ███░░███ ░███░░███ ░███████████  ░░░░░███ ░░███ ░███░░███  ░███░░███ 
+	 ░░███  █████  ███  ░███████  ░███ ░███ ░███░░░░░███   ███████  ░███ ░███ ░███  ░██████░  
+	  ░░░█████░█████░   ░███░░░   ░███ ░███ ░███    ░███  ███░░███  ░░███████████   ░███░░███ 
+	    ░░███ ░░███     ░░██████  ████████  █████   █████░░████████  ░░████░████    ████ █████
+	     ░░░   ░░░       ░░░░░░  ░░░░░░░░  ░░░░░   ░░░░░  ░░░░░░░░    ░░░░ ░░░░    ░░░░ ░░░░░ 
+	
+	                                    Created by Gaurav Raj
+	                                      [TheHackersBrain]
+	
+	                            [+] Target Domain: gauravraj.tech
+	
+	 [*] Scanning Started...
+	 [S] Scan Type: [GEO-IP Lookup]
+	
+	------------------------------------[ GEO-IP Lookup ]------------------------------------
+	IP Address: 185.199.110.153
+	Country: United States
+	State: California
+	City: 
+	Latitude: 34.0544
+	Longitude: -118.244
+	--------------------------------[ GEO-IP Lookup Ends Here ]------------------------------------
+	```
+
+- Subnet Calculator
+	```shell-session
+	┌──(elliot@archlinux)-[~]-[192.168.225.72]-[]
+	└─$ webhawk -n -d 'gauravraj.tech'
+	░█████   ███   █████          █████     █████   █████                           █████     
+	░░███   ░███  ░░███          ░░███     ░░███   ░░███                           ░░███      
+	 ░███   ░███   ░███   ██████  ░███████  ░███    ░███   ██████   █████ ███ █████ ░███ █████
+	 ░███   ░███   ░███  ███░░███ ░███░░███ ░███████████  ░░░░░███ ░░███ ░███░░███  ░███░░███ 
+	 ░░███  █████  ███  ░███████  ░███ ░███ ░███░░░░░███   ███████  ░███ ░███ ░███  ░██████░  
+	  ░░░█████░█████░   ░███░░░   ░███ ░███ ░███    ░███  ███░░███  ░░███████████   ░███░░███ 
+	    ░░███ ░░███     ░░██████  ████████  █████   █████░░████████  ░░████░████    ████ █████
+	     ░░░   ░░░       ░░░░░░  ░░░░░░░░  ░░░░░   ░░░░░  ░░░░░░░░    ░░░░ ░░░░    ░░░░ ░░░░░ 
+
+	                                    Created by Gaurav Raj
+	                                      [TheHackersBrain]
+
+	                            [+] Target Domain: gauravraj.tech
+
+	 [*] Scanning Started...
+	 [S] Scan Type: [Subnet Calculator]
+
+	------------------------------------[ Subnet Calculator ]------------------------------------
+	Address       = 185.199.111.153
+	Network       = 185.199.111.153 / 32
+	Netmask       = 255.255.255.255
+	Broadcast     = not needed on Point-to-Point links
+	Wildcard Mask = 0.0.0.0
+	Hosts Bits    = 0
+	Max. Hosts    = 1   (2^0 - 0)
+	Host Range    = { 185.199.111.153 - 185.199.111.153 }
+	------------------------------------[ Content Ends Here ]------------------------------------
+	```
+
+- Subdomain Enumeration
+	```shell-session
+	┌──(elliot@archlinux)-[~]-[192.168.225.72]-[]
+	└─$ webhawk -s -d 'gauravraj.tech'
+	░█████   ███   █████          █████     █████   █████                           █████     
+	░░███   ░███  ░░███          ░░███     ░░███   ░░███                           ░░███      
+	 ░███   ░███   ░███   ██████  ░███████  ░███    ░███   ██████   █████ ███ █████ ░███ █████
+	 ░███   ░███   ░███  ███░░███ ░███░░███ ░███████████  ░░░░░███ ░░███ ░███░░███  ░███░░███ 
+	 ░░███  █████  ███  ░███████  ░███ ░███ ░███░░░░░███   ███████  ░███ ░███ ░███  ░██████░  
+	  ░░░█████░█████░   ░███░░░   ░███ ░███ ░███    ░███  ███░░███  ░░███████████   ░███░░███ 
+	    ░░███ ░░███     ░░██████  ████████  █████   █████░░████████  ░░████░████    ████ █████
+	     ░░░   ░░░       ░░░░░░  ░░░░░░░░  ░░░░░   ░░░░░  ░░░░░░░░    ░░░░ ░░░░    ░░░░ ░░░░░ 
+
+	                                    Created by Gaurav Raj
+	                                      [TheHackersBrain]
+
+	                            [+] Target Domain: gauravraj.tech
+
+	 [*] Scanning Started...
+	 [S] Scan Type: [Subdomains Finder]
+
+	------------------------------------[ Subdomain Finder ]------------------------------------
+	[+] gauravraj.tech
+	[+] blog.gauravraj.tech
+	[+] *.gauravraj.tech
+	[+] www.gauravraj.tech
+	------------------------------------[ Subdomain Finder ]------------------------------------
+	```
+
+- Port Scan
+	```shell-session
+	┌──(elliot@archlinux)-[~]-[192.168.225.72]-[]
+	└─$ webhawk -p -d 'gauravraj.tech'
+	░█████   ███   █████          █████     █████   █████                           █████     
+	░░███   ░███  ░░███          ░░███     ░░███   ░░███                           ░░███      
+	 ░███   ░███   ░███   ██████  ░███████  ░███    ░███   ██████   █████ ███ █████ ░███ █████
+	 ░███   ░███   ░███  ███░░███ ░███░░███ ░███████████  ░░░░░███ ░░███ ░███░░███  ░███░░███ 
+	 ░░███  █████  ███  ░███████  ░███ ░███ ░███░░░░░███   ███████  ░███ ░███ ░███  ░██████░  
+	  ░░░█████░█████░   ░███░░░   ░███ ░███ ░███    ░███  ███░░███  ░░███████████   ░███░░███ 
+	    ░░███ ░░███     ░░██████  ████████  █████   █████░░████████  ░░████░████    ████ █████
+	     ░░░   ░░░       ░░░░░░  ░░░░░░░░  ░░░░░   ░░░░░  ░░░░░░░░    ░░░░ ░░░░    ░░░░ ░░░░░ 
+	
+	                                    Created by Gaurav Raj
+	                                      [TheHackersBrain]
+	
+	                            [+] Target Domain: gauravraj.tech
+	
+	 [*] Scanning Started...
+	 [S] Scan Type: [NMAP Scan]
+	
+	------------------------------------[ NMAP Scan ]------------------------------------
+	error valid key required
+	--------------------------------[ NMAP Scan Ends Here ]------------------------------------
+	```
+
+- Builtwith Recon
+	```shell-session
+	┌──(elliot@archlinux)-[~]-[192.168.225.72]-[]
+	└─$ webhawk -b -d 'gauravraj.tech'
+	░█████   ███   █████          █████     █████   █████                           █████     
+	░░███   ░███  ░░███          ░░███     ░░███   ░░███                           ░░███      
+	 ░███   ░███   ░███   ██████  ░███████  ░███    ░███   ██████   █████ ███ █████ ░███ █████
+	 ░███   ░███   ░███  ███░░███ ░███░░███ ░███████████  ░░░░░███ ░░███ ░███░░███  ░███░░███ 
+	 ░░███  █████  ███  ░███████  ░███ ░███ ░███░░░░░███   ███████  ░███ ░███ ░███  ░██████░  
+	  ░░░█████░█████░   ░███░░░   ░███ ░███ ░███    ░███  ███░░███  ░░███████████   ░███░░███ 
+	    ░░███ ░░███     ░░██████  ████████  █████   █████░░████████  ░░████░████    ████ █████
+	     ░░░   ░░░       ░░░░░░  ░░░░░░░░  ░░░░░   ░░░░░  ░░░░░░░░    ░░░░ ░░░░    ░░░░ ░░░░░ 
+
+	                                    Created by Gaurav Raj
+	                                      [TheHackersBrain]
+
+	                            [+] Target Domain: gauravraj.tech
+
+	 [*] Scanning Started...
+	 [S] Scan Type: [Builtwith Recon]
+
+	------------------------------------ [ Builtwith Recon ]------------------------------------
+	[+] SSL by Default
+	[+] UNPKG
+	[+] Content Delivery Network
+	[+] jsDelivr
+	[+] Viewport Meta
+	[+] IPhone / Mobile Compatible
+	[+] Apache
+	[+] Apache 2.4
+	[+] Ubuntu
+	[+] Express
+	[+] LetsEncrypt
+	[+] MailChannels
+	[+] SPF
+	[+] Flockmail
+	[+] Hostinger DNS
+	[+] Gatsby JS
+	[+] Apple Mobile Web Clips Icon
+	[+] Google Analytics
+	[+] Google Webmaster
+	[+] Google Universal Analytics
+	[+] Varnish
+	[+] GitHub Hosting
+	[+] Fastly
+	[+] Fastly Hosted
+	[+] Fastly Load Balancer
+	[+] Hostinger Registrar
+	[+] IPv6
+	------------------------------------ [ Builtwith Recon ]------------------------------------
+	```
+
+- Some of the features uses API Keys from specific sites which can be configured using the `--config` flag which will list all the options and feature which needs an **API Key**
+	```shell-session
+	┌──(elliot@archlinux)-[~]-[192.168.225.72]-[]
+	└─$ webhawk --config              
+	╭──────────────────────────────────────────────────────────────────────────────────╮
+	│                           Webhawk Configuration Wizard                           │
+	╰──────────────────────────────────────────────────────────────────────────────────╯
+
+	1. Builtwith API
+
+	> Choose Option: 1
+	Enter API Key: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+	```
+
+- Version Details
+	```shell-session
+	┌──(elliot@archlinux)-[~]-[192.168.225.72]-[]
+	└─$ webhawk -v
+	Webhawk 0.6.4
 	```
